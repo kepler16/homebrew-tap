@@ -2,27 +2,27 @@ class Kmono < Formula
   desc "Clojure monorepo tool"
   homepage "https://github.com/kepler16/kmono"
   license "MIT"
-  version "4.12.1"
+  version "4.12.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kepler16/kmono/releases/download/v4.12.1/kmono-macos-amd64.tar.gz"
-      sha256 "df9e39ce059589bee07b361731f8b900d8c5bcba97d6a66691cc8ace5e378c78"
+      url "https://github.com/kepler16/kmono/releases/download/v4.12.2/kmono-macos-amd64.tar.gz"
+      sha256 "d0a4445eafde93cefb17ce99020617701588213b1ba1bfb42137f1a3e85decdd"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kepler16/kmono/releases/download/v4.12.1/kmono-macos-arm64.tar.gz"
-      sha256 "33095cd205062d5f76a09fc06798fcd949f621db98db996d9b07acdb6e5dbf95"
+      url "https://github.com/kepler16/kmono/releases/download/v4.12.2/kmono-macos-arm64.tar.gz"
+      sha256 "72eb3692a940fb771932dedb13009551b2ddde5ffeddaa4858f59a38ac72a8eb"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kepler16/kmono/releases/download/v4.12.1/kmono-linux-amd64.tar.gz"
-      sha256 "2dceefcceb38bd45eac92b3d68025bf7031f1ec4cf699ccd20a6bda6ae00b769"
+      url "https://github.com/kepler16/kmono/releases/download/v4.12.2/kmono-linux-amd64.tar.gz"
+      sha256 "9fb551d3fdabc3323e290c83d428028e8e5b6352b313d65f6909c8a3804cd963"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kepler16/kmono/releases/download/v4.12.1/kmono-linux-arm64.tar.gz"
-      sha256 "96e87e78b6eca78e401ea1eb7f779a9c6094e06d3d5f57e146e92555de3a5b78"
+      url "https://github.com/kepler16/kmono/releases/download/v4.12.2/kmono-linux-arm64.tar.gz"
+      sha256 "75e9b062ee587de0470676559f616c1fedee39ca9adbaeb2ad7b20006a65a118"
     end
   end
 
