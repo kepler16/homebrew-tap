@@ -11,3 +11,9 @@ brew install kepler16/tap/kl
 ```bash
 brew install kepler16/tap/kmono
 ```
+
+### [KROUT](https://github.com/kepler16/krout)
+
+```bash
+brew install kepler16/tap/krout
+```

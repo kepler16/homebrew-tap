@@ -28,6 +28,10 @@ jobs:
         git add .
         git commit -m "${message}" || true
 
+        message=$(scripts/compile.bb kepler16 krout)
+        git add .
+        git commit -m "${message}" || true
+
     - name: Release
       run: |
         git push
