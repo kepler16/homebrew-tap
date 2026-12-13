@@ -2,27 +2,27 @@ class Krout < Formula
   desc "Reverse proxy and DNS server for stable local .test domains"
   homepage "https://github.com/kepler16/krout"
   license "MIT"
-  version "2026.12.13.2"
+  version "2026.12.13.8"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kepler16/krout/releases/download/2026.12.13.2/krout-macos-amd64.tar.gz"
-      sha256 "186cf47f845139e8ae2d9c7eeb1a5e31f8c3a5969332b26ee5ad7b3be88e8b5b"
+      url "https://github.com/kepler16/krout/releases/download/2026.12.13.8/krout-macos-amd64.tar.gz"
+      sha256 "88971bf5e7bb67a6ffe2d74946cdc6d3a93eb679caf0e1aceac0560765cf165b"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kepler16/krout/releases/download/2026.12.13.2/krout-macos-arm64.tar.gz"
-      sha256 "1e25ec26caad50fdabca1d21554ac6b2f6e3f1394c9875191a9c8f4fd8d3272a"
+      url "https://github.com/kepler16/krout/releases/download/2026.12.13.8/krout-macos-arm64.tar.gz"
+      sha256 "bebeac7df19d7005920333d19771150f545320c58b33a29959a0d75e4d0e7f86"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kepler16/krout/releases/download/2026.12.13.2/krout-linux-amd64.tar.gz"
-      sha256 "ab13e80c9aef67ee36bed4a79e94d1c2b28a68242ac49f1a5b142e0ba71138d2"
+      url "https://github.com/kepler16/krout/releases/download/2026.12.13.8/krout-linux-amd64.tar.gz"
+      sha256 "7d4b312844aef2982d566127fbdc1c275b81b80c4ce00a7cf109509f36d31859"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kepler16/krout/releases/download/2026.12.13.2/krout-linux-arm64.tar.gz"
-      sha256 "f4ba2773cd208479cb79ef7a6cb3b2f4b59c7f6308157711c98539cd5810d635"
+      url "https://github.com/kepler16/krout/releases/download/2026.12.13.8/krout-linux-arm64.tar.gz"
+      sha256 "b0e8cc8921999ee6ce7b37160f15e84b1ddd0ffb251152289e8ecceade1182fd"
     end
   end
 
